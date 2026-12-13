@@ -1,0 +1,255 @@
+.first {
+    background-color: rgb(2, 56, 106);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: white;
+}
+
+h4,
+span {
+
+    color: rgb(76, 161, 240);
+}
+
+a {
+    margin: 10px;
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.12);
+    text-decoration: none;
+    border-radius: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    padding: 10px 20px;
+}
+
+.anchor {
+    color: #0b6efd;
+    background-color: #18335d;
+    border-radius: 50px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.second {
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 10px;
+    margin: 10 px;
+
+}
+
+.imaage {
+    float: left;
+    border-radius: 50%;
+    padding: 15px;
+}
+
+.aboutinfo {
+    margin-left: 120px;
+    padding-top: 25px;
+}
+
+img {
+    width: 10%;
+    border-radius: 70px;
+    margin: 10px;
+
+}
+
+h3 {
+    color: blue;
+
+}
+
+.third {
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 20px;
+
+}
+
+.sko {
+    background-color: #f8fbff;
+    border: 3px solid #edf2f7;
+    width: 200px;
+
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.skt {
+    background-color: #f8fbff;
+    border: 3px solid #edf2f7;
+    width: 200px;
+
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.skth {
+    background-color: #f8fbff;
+    border: 3px solid #edf2f7;
+    width: 200px;
+
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.skfo {
+    background-color: #f8fbff;
+    border: 3px solid #edf2f7;
+    width: 200px;
+
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.all {
+
+    float: left;
+    width: 25%;
+    padding-inline: 10px;
+    box-sizing: border-box;
+
+    margin-bottom: 20px;
+}
+
+.clear-fix {
+    clear: both;
+}
+
+.sp {
+    color: black;
+}
+
+.hfi {
+    color: rgb(67, 67, 239);
+}
+
+.hfour {
+    color: black;
+}
+
+.forth {
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 10px;
+
+}
+
+.top {
+    align-items: center;
+    padding: 10px;
+    margin: 10px;
+}
+
+.cm {
+    float: left;
+    margin-right: 20px;
+    padding: 5px;
+    background-color: #ffffff;
+    border: 1px solid #dbeafe;
+    border-radius: 10px;
+}
+
+.imgtwo {
+    float: left;
+    width: 65px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.info {
+    float: left;
+}
+
+hr {
+
+
+    margin-bottom: 20px;
+    border-color: #5f96ed;
+}
+
+.hfour {
+    margin-bottom: 4px;
+    color: #7c7d7e
+}
+
+.hfi {
+    margin-bottom: 4px;
+    color: #0b6efd;
+
+}
+
+.sp {
+    color: #46484b;
+    display: block;
+
+}
+
+.one-p {
+    clear: both;
+    color: #334155;
+}
+
+.one {
+    background-color: #f8fafc;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-left: 4px solid #0b6efd;
+}
+
+
+.fp {
+    color: white;
+}
+
+.fivth {
+    background-color: rgb(2, 56, 106);
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.contact {
+    color: white;
+}
+.tm {
+    margin: 10px;
+    padding: 10px;
+}
+.sixth {
+    text-align: center;
+    background-color: rgb(1, 25, 48);
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 20px;
+
+}
+
+.psx {
+    color: aliceblue;
+}
+
+body {
+    background-color: #e0e0e2;
+}
+
+.container {
+    margin: auto;
+    width: 90%;
+}
